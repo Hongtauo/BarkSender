@@ -1,0 +1,8 @@
+# Bark服务器配置模板
+# 请复制此文件为 configs.yaml 并填入您的实际配置信息
+
+server:
+  bark-server-ip: "your_server_ip"       # 服务器IP地址，如: 192.168.1.100
+  bark-server-port: 8080                 # 服务器端口，默认8080
+  bark-username: "your_username"         # HTTP Basic Auth用户名（可选）
+  bark-password: "your_password"         # HTTP Basic Auth密码（可选）
